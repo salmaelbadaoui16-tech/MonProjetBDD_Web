@@ -1,0 +1,5 @@
+Flask==3.2.2
+pandas
+SQLAlchemy
+openpyxl
+psycopg2-binary
